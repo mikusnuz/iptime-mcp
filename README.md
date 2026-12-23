@@ -2,6 +2,8 @@
 
 # iptime-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-mikusnuz-iptime-mcp-33491e15/badge.svg)](https://www.tensorblock.co/mcp/servers/github-mikusnuz-iptime-mcp-33491e15)
+
 A safety-gated Model Context Protocol (MCP) server for operating ipTIME routers without repeatedly opening the web admin panel.
 
 It can inspect router state, discover which catalogued operations a specific model and firmware support, and perform confirmed changes across networking, Wi-Fi, NAT, firewall, VPN, DDNS, USB/NAS, system, and automation features.

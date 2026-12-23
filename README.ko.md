@@ -2,6 +2,8 @@
 
 # iptime-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-mikusnuz-iptime-mcp-33491e15/badge.svg)](https://www.tensorblock.co/mcp/servers/github-mikusnuz-iptime-mcp-33491e15)
+
 ipTIME 관리자 페이지를 매번 열지 않고도 공유기를 조회하고 관리할 수 있게 해주는 안전 중심의 Model Context Protocol(MCP) 서버입니다.
 
 공유기 상태 조회, 모델·펌웨어별 지원 기능 확인, 네트워크·Wi-Fi·NAT·방화벽·VPN·DDNS·USB/NAS·시스템·자동화 기능 변경을 지원합니다. 모든 공유기 변경은 검토 가능한 계획을 거치지만 확인 토큰을 다시 입력할 필요는 없습니다.
